@@ -1,13 +1,8 @@
-# Welcome to the BigData_Management wiki!
+### Some notes about what we need to do for Spring 2015
 
+#### Web - site:
 
-## Some notes about what we need to do for Spring 2015
-
-MAS-DSE spring plan.
-
-Web - site:
-
-make skeleton sites for the two spring courses: DSE220 Machine learning and DSE230 data analysis using Hadoop and Spark.
+Sachin and Anwaya: make skeleton sites for the two spring courses: DSE220 Machine learning and DSE230 data analysis using Hadoop and Spark.
 
 Sachin: improve on pointers to slides in Sanjoy’s class.
 
@@ -15,18 +10,22 @@ Sachin: improve on pointers to slides in Sanjoy’s class.
 Github Repositories
 
 Need a new github repository for managing shared resources:
-IAM management
-Hadoop using MrJob
-Uploading data to HDFS on a shared cluster.
-Spark server
-Ganglia
+*Kevin:*
 
-When sharing a spark server - can you run multiple notebooks? How?
+* IAM management: script for creating accounts from CSV file. Creates credentials file for each student. The student, using the generated file and a script to fill in the needed creds in .Vault.
+* Hadoop using MrJob
+* Uploading data to HDFS on a shared cluster. to be executed after the cluster is stable.
 
-Profiling package:
+Later on:
+* Ganglia
+* Spark
+* Spark Streaming.
 
-Follow directions in http://pynash.org/2013/03/06/timing-and-profiling.html
+=== Configuration for clients ===
 
-install dagtype
+The students will need to install (pip install) the following packages:
+
+* dagtype
+* Profiling package: Follow directions in http://pynash.org/2013/03/06/timing-and-profiling.html
 
 
