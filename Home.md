@@ -25,7 +25,7 @@ Later on:
 
 The students will need to install (pip install) the following packages:
 
-* dagtype
+* dagtype: https://pypi.python.org/pypi/DAGPype ?
 * Profiling package: Follow directions in http://pynash.org/2013/03/06/timing-and-profiling.html
 
 
